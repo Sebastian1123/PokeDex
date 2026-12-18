@@ -49,14 +49,6 @@ En Android, el `Spinner` permite seleccionar una opción dentro de un conjunto a
 
 ---
 
-## 🎨 Proceso de Diseño (UI/UX)
-
-| Sketch Inicial | Wireframe (Baja Fidelidad) | Mockup (Alta Fidelidad) |
-| :---: | :---: | :---: |
-| ![Sketch Conceptual de la Interfaz](docs/imagenes/sketch_pokedex.jpg) | ![Wireframe Estructural](docs/imagenes/wireframe_pokedex.jpg) | ![Mockup de Alta Fidelidad](docs/imagenes/mockup_pokedex.jpg) |
-
----
-
 ## 📸 Capturas de la Aplicación (Emulador)
 
 ### A. Pantalla de Carga y Catálogo Principal
