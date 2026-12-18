@@ -142,11 +142,11 @@ graph TD
 
 | Carga Inicial (Sincronizando) | Vista Principal (Cuadrícula M3) |
 | :---: | :---: |
-| ![Carga Inicial](imagenes/Captura%20de%20pantalla%202026-12-18%20010911.png) | ![Vista Principal](imagenes/Captura%20de%20pantalla%202026-12-18%20010932.png) |
+| <img src="https://github.com/Sebastian1123/PokeDex/blob/main/imagenes/Captura%20de%20pantalla%202026-12-18%20010911.png?raw=true" width="260" alt="Carga Inicial"> | <img src="https://github.com/Sebastian1123/PokeDex/blob/main/imagenes/Captura%20de%20pantalla%202026-12-18%20010932.png?raw=true" width="260" alt="Vista Principal"> |
 
 | Ficha de Detalle y Estadísticas Base | Búsqueda en Tiempo Real y Limpiar Filtros |
 | :---: | :---: |
-| ![Ficha de Detalle](imagenes/Captura%20de%20pantalla%202026-12-18%20010942.png) | ![Búsqueda Filtrada](imagenes/Captura%20de%20pantalla%202026-12-18%20011023.png) |
+| <img src="https://github.com/Sebastian1123/PokeDex/blob/main/imagenes/Captura%20de%20pantalla%202026-12-18%20010942.png?raw=true" width="260" alt="Ficha de Detalle"> | <img src="https://github.com/Sebastian1123/PokeDex/blob/main/imagenes/Captura%20de%20pantalla%202026-12-18%20011023.png?raw=true" width="260" alt="Búsqueda Filtrada"> |
 
 ---
 
